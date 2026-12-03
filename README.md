@@ -2,7 +2,7 @@
 
 Wechat: anTtutu  
 QQ: 78537438  
-Email: anttu0531@gmail.com  
+Email: anttu@foxmail.com  
 Blog: https://anTtutu.github.io
 <!--
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anTtutu)
